@@ -2,8 +2,6 @@ export const Footer = () => {
     return (
         <>
             <main className="main">
-
-
                 <section id="contacts" className="contacts section-offset">
                     <div className="container">
                         <h2 className="section-title contacts-title">Contacts</h2>
